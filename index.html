@@ -1,0 +1,311 @@
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Encontre o Amor da Vida dela 😍</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* ====== RESET ====== */
+* {margin:0; padding:0; box-sizing:border-box;}
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb);
+    color: #333;
+    min-height: 100vh;
+}
+
+/* ====== MENU ====== */
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 20px 0;
+    background: rgba(0,0,0,0.5);
+}
+.menu a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 10px;
+    background: #ff1493;
+    transition: background 0.3s, transform 0.3s;
+}
+.menu a:hover {
+    background: #ff69b4;
+    transform: scale(1.1);
+}
+
+/* ====== TITULO ====== */
+h1 {
+    font-size: 3rem;
+    text-align: center;
+    margin: 30px 0;
+    color: #fff;
+    text-shadow: 2px 2px 5px #ff1493;
+    animation: pulseColor 3s infinite alternate, pulseScale 2s infinite;
+}
+@keyframes pulseScale {
+    0%,100% {transform: scale(1);}
+    50% {transform: scale(1.1);}
+}
+@keyframes pulseColor {
+    0% {text-shadow: 2px 2px 5px #ff1493;}
+    25% {text-shadow: 2px 2px 5px #ff69b4;}
+    50% {text-shadow: 2px 2px 5px #ff4500;}
+    75% {text-shadow: 2px 2px 5px #ffb6c1;}
+    100% {text-shadow: 2px 2px 5px #ff1493;}
+}
+
+/* ====== FOTO PRINCIPAL ====== */
+.photo-container {
+    margin: 20px auto;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid #fff;
+    box-shadow: 0 0 20px rgba(255,255,255,0.7);
+    position: relative;
+}
+.photo-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+.photo-container:hover img {
+    transform: scale(1.1) rotate(3deg);
+}
+.heart {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background: url('https://cdn-icons-png.flaticon.com/512/833/833472.png') no-repeat center/contain;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation: heartbeat 1s infinite;
+}
+@keyframes heartbeat {
+    0%,100% {transform: translate(-50%, -50%) scale(1);}
+    50% {transform: translate(-50%, -50%) scale(1.3);}
+}
+
+/* ====== SEÇÕES ====== */
+.section {
+    max-width: 800px;
+    margin: 30px auto;
+    background: rgba(255,255,255,0.85);
+    padding: 20px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+}
+.section h2 {
+    color: #ff1493;
+    margin-bottom: 10px;
+}
+.section p {
+    color: #333;
+    font-size: 1.1rem;
+}
+
+/* ====== GALERIA ====== */
+.gallery-cards {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.gallery-cards .card {
+    width: 180px;
+    height: 180px;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.gallery-cards .card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+.gallery-cards .card:hover img {
+    transform: scale(1.1) rotate(2deg);
+}
+.gallery-cards .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+}
+
+/* ====== CONTACT CARDS ====== */
+.contacts {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+}
+.contact-card {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s, background 1s;
+    width: 200px;
+    animation: floatCard 3s infinite alternate;
+}
+.contact-card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+    background: rgba(255, 182, 193, 0.9);
+}
+.contact-card a {
+    display: block;
+    text-decoration: none;
+    color: #ff1493;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: color 0.3s, transform 0.3s;
+}
+.contact-card a:hover {
+    color: #ff69b4;
+    transform: scale(1.1);
+}
+
+/* ====== REFER FRIEND ====== */
+.refer-friend {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.refer-friend .refer-btn {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 15px;
+    background: #ff1493;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.3s, background 0.3s;
+    margin-top: 15px;
+}
+.refer-friend .refer-btn:hover {
+    transform: scale(1.1);
+    background: #ff69b4;
+}
+.refer-friend img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-top: 15px;
+    border: 4px solid #ff1493;
+}
+
+/* ====== FUN TEXT ====== */
+.fun-text {
+    margin-top: 40px;
+    font-size: 1.5rem;
+    text-align: center;
+    color: #fff;
+    text-shadow: 1px 1px 3px #ff1493;
+    animation: swing 2s infinite;
+}
+@keyframes swing {
+    0%,100% {transform: rotate(0deg);}
+    25% {transform: rotate(2deg);}
+    75% {transform: rotate(-2deg);}
+}
+
+/* ====== RESPONSIVO ====== */
+@media(max-width:600px){
+    .contacts {flex-direction: column;}
+    .gallery-cards {flex-direction: column;}
+    .menu {flex-direction: column;}
+}
+</style>
+</head>
+<body>
+
+<!-- MENU -->
+<nav class="menu">
+    <a href="#home">Início</a>
+    <a href="#about">Sobre ela</a>
+    <a href="#gallery">Galeria</a>
+    <a href="#looking-for">O que ela procura</a>
+    <a href="#contacts">Contatos</a>
+    <a href="#refer-gustavo">Indique amiga</a>
+</nav>
+
+<!-- TÍTULO -->
+<h1 id="home">Encontre o Amor da Vida dela 😍</h1>
+
+<!-- FOTO PRINCIPAL -->
+<div class="photo-container">
+    <img src="https://i.postimg.cc/Gt3J88mN/isa-png.jpg" alt="Foto da amiga">
+    <div class="heart"></div>
+</div>
+
+<!-- SOBRE ELA -->
+<div class="section" id="about">
+    <h2>Sobre ela 💖</h2>
+    <p>
+        Isabelly é a pessoa mais divertida da turma, ama música, café e rir das próprias piadas 😎. 
+        Está aqui procurando alguém tão divertido e apaixonado quanto ela!
+    </p>
+</div>
+
+<!-- GALERIA DIVERTIDA -->
+<div class="section" id="gallery">
+    <h2>Galeria divertida 📸</h2>
+    <div class="gallery-cards">
+        <div class="card"><img src="https://i.postimg.cc/m21ftt1c/36abb00d-08b1-4985-b1ae-2ccf9f61b003.jpg" alt="Foto 1"></div>
+        <div class="card"><img src="https://i.postimg.cc/3JvV3VzW/cd699bfb-8025-4315-b5f9-fb9f835ed7f3.jpg" alt="Foto 2"></div>
+        <div class="card"><img src="https://i.postimg.cc/HWqH0wg2/f9641fd7-abe5-4c0e-a184-357405f77839.jpg" alt="Foto 3"></div>
+    </div>
+</div>
+
+<!-- O QUE ELA PROCURA -->
+<div class="section" id="looking-for">
+    <h2>O que ela procura 💖</h2>
+    <p>
+        Procuro alguém divertido 😎, que ame música 🎵, café ☕ e tenha senso de humor!  
+        Se você se encaixa, clique no WhatsApp e diga: "Oi, quero te conhecer!" 😍
+    </p>
+</div>
+
+<!-- INDICAR AMIGA PARA GUSTAVO COM FOTO SUA -->
+<div class="section refer-friend" id="refer-gustavo">
+    <h2>Indique uma amiga para o meu colega Gustavo! 👯‍♂️</h2>
+    <p>
+        Se você conhece alguém legal e divertida que poderia combinar com o meu colega Gustavo, clique no botão abaixo e mande o WhatsApp com a mensagem pronta.  
+        Ele vai adorar receber sua indicação! 😎💌
+    </p>
+    <a href="https://wa.me/558393139871?text=Oi!%20Quero%20indicar%20uma%20amiga%20para%20o%20Gustavo%20😄" class="refer-btn" target="_blank">Indicar amiga 💌</a>
+    <p>Aqui está quem está pedindo a indicação:</p>
+    <img src="https://i.postimg.cc/8zWSnj1p/32355039-5bfb-42da-a3fd-1db1d967c69a.jpg" alt="Foto do usuário">
+</div>
+
+<!-- CONTATOS -->
+<div class="contacts" id="contacts">
+    <div class="contact-card">
+        <h3>WhatsApp</h3>
+        <a href="https://wa.me/558391259592?text=Oi!%20Vi%20seu%20perfil%20e%20quero%20te%20conhecer%20😍" target="_blank">Clique para mandar mensagem 💌</a>
+    </div>
+    <div class="contact-card">
+        <h3>Instagram</h3>
+        <a href="https://www.instagram.com/isabellyxs._?igsh=NXFzdGxsYnQxMXY5" target="_blank">@isabellyxs._ 📸</a>
+    </div>
+</div>
+
+<!-- MENSAGEM DIVERTIDA -->
+<div class="fun-text">
+    Aviso: Se você clicar, prepare-se para se apaixonar! 💖
+</div>
+
+</body>
+</html>
